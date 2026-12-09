@@ -1,10 +1,10 @@
 {
   "JVE224503078WE": {
-    "status": "SuspendedEV",
-    "notifyCount": 3
-  },
-  "JVE241100723WE": {
     "status": "Charging",
     "notifyCount": 0
+  },
+  "JVE241100723WE": {
+    "status": "SuspendedEV",
+    "notifyCount": 1
   }
 }
